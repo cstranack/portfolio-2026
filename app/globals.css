@@ -79,6 +79,50 @@ section {
   scroll-margin-top: 6rem;
 }
 
+.supply-prototype { margin-block-start: clamp(3rem,7vw,6rem); }
+.supply-prototype h2 { margin-block: .65rem 1.4rem; }
+.supply-prototype-frame {
+  overflow: hidden;
+  border: 1px solid var(--accent);
+  border-radius: 20px;
+  background: var(--accent-soft);
+  box-shadow: 0 16px 40px rgba(52,35,87,.12);
+}
+.supply-prototype-bar {
+  display: flex;
+  flex-wrap: wrap;
+  justify-content: space-between;
+  gap: .5rem 1rem;
+  padding: .8rem 1rem;
+  color: var(--accent-strong);
+  font-size: .875rem;
+  font-weight: 700;
+}
+.supply-prototype-bar a { text-decoration: underline; text-underline-offset: .2em; }
+.supply-prototype-stage {
+  position: relative;
+  display: grid;
+  place-items: center;
+  height: clamp(310px,56vw,640px);
+  background: #f8f5ff;
+}
+.supply-prototype-stage img { object-fit: contain; }
+.supply-prototype-stage iframe { display: block; width: 100%; height: 100%; border: 0; }
+.supply-prototype-stage button,
+.workflow-design-load {
+  position: relative;
+  margin: 1rem;
+  padding: .8rem 1.1rem;
+  border: 0;
+  border-radius: 999px;
+  background: var(--accent-strong);
+  color: white;
+  font: inherit;
+  font-weight: 700;
+  box-shadow: 0 6px 24px rgba(52,35,87,.3);
+  cursor: pointer;
+}
+
 .back-to-top {
   position: fixed;
   right: clamp(1rem,2.5vw,2rem);

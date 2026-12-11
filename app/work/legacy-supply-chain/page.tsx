@@ -6,6 +6,7 @@ import CaseStudyFooterNav from "@/components/CaseStudyFooterNav";
 import SupplyChainHeroVisual from "@/components/SupplyChainHeroVisual";
 import SchedulingLogicVisual from "@/components/SchedulingLogicVisual";
 import SupplyJourneyVisual from "@/components/SupplyJourneyVisual";
+import SupplyPrototype from "@/components/SupplyPrototype";
 
 export default function LegacySupplyChainPage() {
   return (
@@ -49,6 +50,8 @@ export default function LegacySupplyChainPage() {
         title="From a dense legacy desktop tool to a clearer planning experience"
         description="The redesign introduced stronger hierarchy, visible actions, clearer filters and more usable delivery-planning controls."
       />
+
+      <SupplyPrototype />
 
       <section className="supply-context">
         <div>

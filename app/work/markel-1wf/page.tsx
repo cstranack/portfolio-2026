@@ -2,10 +2,10 @@ import Link from "next/link";
 import PageWrapper from "@/components/PageWrapper";
 import CaseStudyMeta from "@/components/CaseStudyMeta";
 import CaseStudyImageBlock from "@/components/CaseStudyImageBlock";
-import CaseStudyConfidentialityNote from "@/components/CaseStudyConfidentialityNote";
 import CaseStudyFooterNav from "@/components/CaseStudyFooterNav";
 import WorkflowHeroVisual from "@/components/WorkflowHeroVisual";
 import WorkflowReframeVisual from "@/components/WorkflowReframeVisual";
+import WorkflowDesignEmbed from "@/components/WorkflowDesignEmbed";
 
 export default function MarkelOneWorkflowPage() {
   return (
@@ -51,8 +51,6 @@ export default function MarkelOneWorkflowPage() {
         </article>
       </section>
 
-      <CaseStudyConfidentialityNote />
-
       <CaseStudyImageBlock
         imageSrc="/visuals/markel-1wf/before-and-after.png"
         imageAlt="Before and after comparison showing a dense table-based Policy Page transformed into a clearer structured policy view."
@@ -60,6 +58,8 @@ export default function MarkelOneWorkflowPage() {
         title="From dense reference-based tables to a clearer policy-level experience"
         description="The redesign reduced duplication, established a stronger hierarchy and brought related policy information into a structure users could scan and act on."
       />
+
+      <WorkflowDesignEmbed />
 
       <section className="workflow-strategy">
         <div className="workflow-strategy-heading">
