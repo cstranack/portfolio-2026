@@ -1,5 +1,6 @@
 import Image from "next/image";
 import Link from "next/link";
+import type { ReactNode } from "react";
 
 type ProjectCardProps = {
   title: string;
@@ -8,6 +9,7 @@ type ProjectCardProps = {
   tags?: string[];
   imageSrc?: string;
   imageAlt?: string;
+  visual?: ReactNode;
 };
 
 export default function ProjectCard({
@@ -17,6 +19,7 @@ export default function ProjectCard({
   tags = [],
   imageSrc,
   imageAlt = "",
+  visual,
 }: ProjectCardProps) {
   return (
     <Link href={href} className="project-card-link">
@@ -34,7 +37,7 @@ export default function ProjectCard({
           flexDirection: "column",
         }}
       >
-        {imageSrc && (
+        {(visual || imageSrc) && (
           <div
             className="project-card-media"
             style={{
@@ -48,7 +51,7 @@ export default function ProjectCard({
               marginBottom: "1rem",
             }}
           >
-            <Image
+            {visual ?? (imageSrc && <Image
               className="project-card-image"
               src={imageSrc}
               alt={imageAlt}
@@ -58,7 +61,7 @@ export default function ProjectCard({
                 objectPosition: "left top",
               }}
               sizes="(max-width: 700px) 100vw, (max-width: 1199px) 50vw, 33vw"
-            />
+            />)}
           </div>
         )}
 

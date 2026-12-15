@@ -124,8 +124,23 @@ export default function Home() {
             title="Markel Internal Design System"
             description="Designed and built a reusable Angular component library and documentation platform for Markel’s internal product ecosystem."
             href="/work/markel-design-system"
-            imageSrc="/visuals/homepage/alertBanner2.png"
-            imageAlt="Preview of the Markel internal design system component library."
+            visual={
+              <div className="ds-card-collage" aria-hidden="true">
+                <div className="ds-card-specimen ds-card-actions">
+                  <small>Actions</small>
+                  <div><strong>Save</strong><span>Cancel</span></div>
+                </div>
+                <div className="ds-card-specimen ds-card-status">
+                  <small>Status badges</small>
+                  <div className="ds-demo-badges"><span>Approved</span><span>Pending</span></div>
+                </div>
+                <div className="ds-card-specimen ds-card-progress">
+                  <small>Progress tracker</small>
+                  <div><b>✓</b><i /><b>2</b><i /><b>3</b></div>
+                  <div className="ds-card-step-labels"><span>Start</span><span>Review</span><span>Submit</span></div>
+                </div>
+              </div>
+            }
             tags={["Angular", "Component Architecture", "Design Systems"]}
           />
 

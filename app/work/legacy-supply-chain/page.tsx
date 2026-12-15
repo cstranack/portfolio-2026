@@ -1,7 +1,7 @@
 import Link from "next/link";
 import PageWrapper from "@/components/PageWrapper";
 import CaseStudyMeta from "@/components/CaseStudyMeta";
-import CaseStudyImageBlock from "@/components/CaseStudyImageBlock";
+import Image from "next/image";
 import CaseStudyFooterNav from "@/components/CaseStudyFooterNav";
 import SupplyChainHeroVisual from "@/components/SupplyChainHeroVisual";
 import SchedulingLogicVisual from "@/components/SchedulingLogicVisual";
@@ -43,15 +43,22 @@ export default function LegacySupplyChainPage() {
         <article><span>The delivery</span><p>Validated high-fidelity prototypes, stakeholder sign-off and a structured handover to the in-house team.</p></article>
       </section>
 
-      <CaseStudyImageBlock
-        imageSrc="/visuals/legacy-supply-chain/before-after.png"
-        imageAlt="Before and after comparison of a legacy supply-chain desktop system redesigned as a web interface."
-        label="Before and after"
-        title="From a dense legacy desktop tool to a clearer planning experience"
-        description="The redesign introduced stronger hierarchy, visible actions, clearer filters and more usable delivery-planning controls."
-      />
-
-      <SupplyPrototype />
+      <section className="supply-comparison" aria-labelledby="order-planning-comparison">
+        <p className="supply-eyebrow">Before and after</p>
+        <h2 id="order-planning-comparison">From a dense desktop tool to clearer order planning.</h2>
+        <div className="supply-comparison-grid">
+          <figure>
+            <figcaption><span>01 · Before</span><strong>Legacy desktop tool</strong></figcaption>
+            <Image src="/visuals/legacy-supply-chain/order-planning-before.png" alt="Legacy purchase-order window, with a dense grid and actions stacked along the right edge" width={2605} height={1326} sizes="(max-width: 720px) 90vw, 510px" />
+            <p>A dense grid and a long column of actions competed for attention.</p>
+          </figure>
+          <figure>
+            <figcaption><span>02 · After</span><strong>Redesigned web experience</strong></figcaption>
+            <Image src="/visuals/legacy-supply-chain/order-planning-after.png" alt="Redesigned Manage order plans screen, with product and delivery date above the order grid" width={2284} height={1485} sizes="(max-width: 720px) 90vw, 510px" />
+            <p>Product and delivery date sit up top, with filters and actions beside the grid they control.</p>
+          </figure>
+        </div>
+      </section>
 
       <section className="supply-context">
         <div>
@@ -72,6 +79,8 @@ export default function LegacySupplyChainPage() {
       </section>
 
       <SchedulingLogicVisual />
+
+      <SupplyPrototype />
 
       <section className="supply-principles">
         <div>

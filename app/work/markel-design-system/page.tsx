@@ -1,7 +1,7 @@
 import Link from "next/link";
 import PageWrapper from "@/components/PageWrapper";
 import CaseStudyMeta from "@/components/CaseStudyMeta";
-import CaseStudyImageBlock from "@/components/CaseStudyImageBlock";
+import { ComponentCollage, DocumentationGallery, WorkflowSpecimens } from "@/components/DesignSystemExhibits";
 import CaseStudyFooterNav from "@/components/CaseStudyFooterNav";
 import DesignSystemHero from "@/components/DesignSystemHero";
 import DesignSystemFeature from "@/components/DesignSystemFeature";
@@ -61,14 +61,12 @@ export default function MarkelDesignSystemPage() {
         </article>
       </section>
 
-      <DesignSystemFeature
-        imageSrc="/visuals/markel-design-system/alertBanner.png"
-        imageAlt="Alert banner documentation with guidance, examples and code navigation."
-        eyebrow="Documentation platform"
-        title="The component and its implementation, side by side."
-        description="Each page combines behaviour, variants, usage guidance and live examples. Developers can understand the intent, inspect the options and move into implementation without hunting through separate sources."
-        mode="tokens"
-      />
+      <section className="ds-component-gallery">
+        <p className="ds-eyebrow">Component collage</p>
+        <h2>Try the building blocks.</h2>
+        <p>Portfolio recreations of the original Angular components, with simple interactions and sample data.</p>
+        <ComponentCollage />
+      </section>
 
       <section className="ds-build-story">
         <div>
@@ -102,30 +100,10 @@ export default function MarkelDesignSystemPage() {
             status, progress, uploads, tables, search, pagination and structured forms.
           </p>
         </div>
-        <div className="ds-gallery-grid">
-          <CaseStudyImageBlock
-            imageSrc="/visuals/markel-design-system/bagde.png"
-            imageAlt="Badge component variants and usage guidance."
-            label="Status & metadata"
-            title="Badges with consistent semantic variants"
-          />
-          <CaseStudyImageBlock
-            imageSrc="/visuals/markel-design-system/progTracker.png"
-            imageAlt="Progress tracker variants for multi-step workflows."
-            label="Workflow state"
-            title="Progress patterns for complex journeys"
-          />
-        </div>
+        <WorkflowSpecimens />
       </section>
 
-      <DesignSystemFeature
-        imageSrc="/visuals/markel-design-system/tableCode.png"
-        imageAlt="Table documentation with implementation snippets and full-size examples."
-        eyebrow="Developer experience"
-        title="Production patterns backed by clear APIs."
-        description="The system pairs full-scale enterprise examples with copyable code. Modular Angular components, content projection and TemplateRef support flexibility without fragmenting the visual language."
-        mode="code"
-      />
+      <DocumentationGallery />
 
       <section className="ds-decisions">
         <div className="ds-decisions-heading">
