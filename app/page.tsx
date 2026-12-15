@@ -281,7 +281,7 @@ export default function Home() {
           <div className="about-portrait-wrap">
             <div className="about-portrait-grid" />
             <div className="about-portrait-card">
-              <Image src="/images/me2.png" alt="Claire Stranack" width={700} height={900} />
+              <Image src="/images/claire-headshot-studio-wide.png" alt="Claire Stranack" width={1086} height={1448} />
             </div>
             <div className="about-float-card about-float-role"><i /> Designer <span>+</span> Developer</div>
             <div className="about-float-card about-float-place"><span>⌁</span><div><small>Based in</small><strong>London, UK</strong></div></div>
